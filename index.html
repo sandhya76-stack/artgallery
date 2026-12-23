@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nikitha Jana — Digital Museum &amp; Sculpture Portfolio</title>
+  <meta name="description" content="Explore the multidisciplinary art portfolio of Nikitha Jana, a Bangalore-based visual artist working across living biomaterials (SCOBY), sculptural relief, classical portraiture, murals, and sound.">
+  <meta name="theme-color" content="#0e0b09">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <!-- Ambient Museum Lighting & Texture -->
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-orb orb-bronze"></div>
+    <div class="ambient-orb orb-ember"></div>
+    <div class="ambient-orb orb-alabaster"></div>
+    <div class="grain-overlay"></div>
+  </div>
+
+  <a class="skip-link" href="#collection">Skip to collection</a>
+
+  <!-- Refined Floating Navigation Bar -->
+  <header class="site-header" id="top">
+    <nav class="nav-shell glass-panel" aria-label="Primary navigation">
+      <a class="brand-mark" href="#top" aria-label="Nikitha Jana — Home">
+        <span class="brand-monogram" aria-hidden="true">NJ</span>
+        <span class="brand-copy">
+          <span class="brand-name">Nikitha Jana</span>
+          <span class="brand-sub">Digital Archive &middot; BLR</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#process">Materiality</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="nav-cta">Inquire</a></li>
+      </ul>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+      </button>
+    </nav>
+
+    <div class="mobile-nav glass-panel" id="mobile-nav" hidden>
+      <a href="#featured">Featured Carousel</a>
+      <a href="#collection">Collection Archive</a>
+      <a href="#process">Process &amp; Materiality</a>
+      <a href="#about">Artist Monograph</a>
+      <a href="#contact">Contact &amp; Commissions</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Exhibition Stage -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow-pill glass-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Bangalore &middot; BVA 2025 &middot; 2026 Archive
+          </p>
+
+          <h1 id="hero-title" class="hero-title">
+            Living Material,<br>
+            <em>Classical Form.</em>
+          </h1>
+
+          <p class="hero-lead">
+            A curated digital museum of <strong>Nikitha Jana</strong>&rsquo;s multidisciplinary practice&mdash;bridging cultivated kombucha biofilm (SCOBY), alabaster-white plaster relief, classical portraiture, monumental murals, and analog sound.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#collection" class="btn btn-bronze">
+              <span>Explore Collection</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#featured" class="btn btn-glass">
+              <span>View Exhibition Carousel</span>
+            </a>
+          </div>
+
+          <dl class="hero-metrics">
+            <div class="metric-item">
+              <dt>Archive</dt>
+              <dd id="metric-count">24 Works</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Disciplines</dt>
+              <dd>5 Curated Wings</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Recognition</dt>
+              <dd>Shilpakala Academy</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Interactive Translucent Hero Vitrine -->
+        <div class="hero-stage">
+          <div class="vitrine-frame glass-panel" id="hero-vitrine">
+            <div class="vitrine-media-wrap">
+              <img
+                id="hero-vitrine-img"
+                src="assets/images/space-between-wounds.webp"
+                alt="The space between wounds, backlit circular SCOBY leather artwork by Nikitha Jana"
+                class="vitrine-img"
+                fetchpriority="high"
+                decoding="async"
+              >
+              <div class="vitrine-vignette" aria-hidden="true"></div>
+              <button type="button" class="vitrine-inspect" id="hero-inspect-btn" aria-label="Inspect featured artwork in full screen">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                <span>Inspect Plate</span>
+              </button>
+            </div>
+
+            <div class="vitrine-caption">
+              <div class="vitrine-meta">
+                <span class="plate-index" id="hero-plate-index">PLATE 01 / 03</span>
+                <span class="plate-year" id="hero-plate-year">2026</span>
+              </div>
+              <h2 class="vitrine-title" id="hero-plate-title">&ldquo;The space between wounds&rdquo;</h2>
+              <p class="vitrine-sub" id="hero-plate-sub">Backlit SCOBY leather &middot; 40 &times; 40 cm</p>
+
+              <div class="vitrine-switcher" role="tablist" aria-label="Hero showcase highlights">
+                <button type="button" role="tab" aria-selected="true" class="vitrine-tab is-active" data-hero-id="space-between-wounds">
+                  <span class="tab-num">01</span>
+                  <span class="tab-label">SCOBY</span>
+                </button>
+                <button type="button" role="tab" aria-selected="false" class="vitrine-tab" data-hero-id="anatomy-introspection">
+                  <span class="tab-num">02</span>
+                  <span class="tab-label">Relief</span>
+                </button>
+                <button type="button" role="tab" aria-selected="false" class="vitrine-tab" data-hero-id="signals-from-living">
+                  <span class="tab-num">03</span>
+                  <span class="tab-label">Henna</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Smooth Scroll-Snap Exhibition Carousel -->
+    <section class="carousel-section" id="featured" aria-roledescription="carousel" aria-label="Featured exhibition highlights">
+      <div class="container section-header">
+        <div>
+          <p class="section-kicker">Exhibition Room I &mdash; Highlights</p>
+          <h2 class="section-title">Selected Works in <em>Motion</em></h2>
+        </div>
+        <p class="section-desc">
+          Swipe, scroll, or step through signature reliefs, glowing biomaterials, classical portraits, and monumental commissions.
+        </p>
+      </div>
+
+      <div class="carousel-wrapper">
+        <div class="carousel-controls container">
+          <button type="button" class="carousel-btn glass-pill" data-direction="previous" aria-label="Previous featured artwork">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <button type="button" class="carousel-btn glass-pill" data-direction="next" aria-label="Next featured artwork">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+
+        <div class="carousel-track" id="featured-track" tabindex="0" role="group" aria-label="Featured artworks slides">
+          <!-- Populated by app.js -->
+        </div>
+
+        <p class="visually-hidden" id="carousel-status" role="status" aria-live="polite"></p>
+        <nav class="carousel-markers" id="carousel-markers" aria-label="Choose a featured artwork"></nav>
+      </div>
+    </section>
+
+    <!-- Curated Collection Explorer with Controls -->
+    <section class="collection-section" id="collection" aria-labelledby="collection-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Exhibition Room II &mdash; Complete Catalogue</p>
+            <h2 id="collection-title" class="section-title">Permanent <em>Collection</em></h2>
+          </div>
+          <p class="section-desc">
+            Filter across biomaterials, sculptural reliefs, classical paintings, anatomical studies, murals, and sound installations.
+          </p>
+        </div>
+
+        <!-- Translucent Collection Controls Bar -->
+        <div class="controls-bar glass-panel" role="region" aria-label="Collection filters and view options">
+          <div class="filter-group" id="filter-pills" role="group" aria-label="Filter by discipline">
+            <button type="button" class="filter-pill is-active" data-category="all" aria-pressed="true">All Works</button>
+            <button type="button" class="filter-pill" data-category="biomaterials" aria-pressed="false">Biomaterials</button>
+            <button type="button" class="filter-pill" data-category="sculpture" aria-pressed="false">Sculpture &amp; Relief</button>
+            <button type="button" class="filter-pill" data-category="paintings" aria-pressed="false">Paintings &amp; Portraits</button>
+            <button type="button" class="filter-pill" data-category="drawings" aria-pressed="false">Drawings &amp; Anatomy</button>
+            <button type="button" class="filter-pill" data-category="murals" aria-pressed="false">Murals &amp; Sound</button>
+          </div>
+
+          <div class="controls-right">
+            <span class="result-count" id="result-count" aria-live="polite">24 works</span>
+
+            <label class="sort-control" for="sort-select">
+              <span class="visually-hidden">Sort collection</span>
+              <select id="sort-select" class="glass-select">
+                <option value="curated">Curated Order</option>
+                <option value="year-desc">Newest First (2026)</option>
+                <option value="title-asc">Title (A&ndash;Z)</option>
+              </select>
+            </label>
+
+            <div class="view-toggle" role="group" aria-label="Layout view">
+              <button type="button" class="view-btn is-active" data-view="grid" aria-pressed="true" aria-label="Gallery grid view" title="Grid view">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+              </button>
+              <button type="button" class="view-btn" data-view="list" aria-pressed="false" aria-label="Catalogue list view" title="Index list view">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="collection-grid" id="collection-grid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Materiality & Process Essay Section -->
+    <section class="process-section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Exhibition Room III &mdash; Studio Notes</p>
+            <h2 id="process-title" class="section-title">Process &amp; <em>Materiality</em></h2>
+          </div>
+          <p class="section-desc">
+            From living microbial membranes and anatomical henna rituals to layered oil glazes and sculptural armatures.
+          </p>
+        </div>
+
+        <div class="process-tabs" role="tablist" aria-label="Studio process chapters">
+          <button type="button" role="tab" aria-selected="true" class="process-tab glass-pill is-active" data-chapter="scoby">
+            <span>01</span> Living Substrate (SCOBY)
+          </button>
+          <button type="button" role="tab" aria-selected="false" class="process-tab glass-pill" data-chapter="still-life">
+            <span>02</span> Oil Layer Progression
+          </button>
+          <button type="button" role="tab" aria-selected="false" class="process-tab glass-pill" data-chapter="spatial">
+            <span>03</span> Sculpture &amp; Spatial Murals
+          </button>
+        </div>
+
+        <div class="process-stage glass-panel" id="process-stage" role="tabpanel">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Artist Monograph / About Section -->
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <article class="about-card glass-panel">
+          <div class="about-portrait-col">
+            <div class="portrait-frame">
+              <img src="assets/images/nikitha-portrait.webp" alt="Black and white portrait of visual artist Nikitha Jana" loading="lazy" decoding="async">
+            </div>
+            <div class="about-badge-stack">
+              <div class="mini-stat">
+                <span class="mini-label">Education</span>
+                <span class="mini-val">BVA, 2025 &mdash; Karnataka Chitrakala Parishath</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-label">Recognition</span>
+                <span class="mini-val">Karnataka Shilpakala Academy, Bangalore</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-label">Base</span>
+                <span class="mini-val">Bangalore, India</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-copy-col">
+            <p class="section-kicker">Artist Monograph</p>
+            <h2 id="about-title" class="section-title">Anatomy as an <em>Emotional Language</em></h2>
+
+            <blockquote class="artist-quote">
+              &ldquo;Working with a living substrate demands shared authorship, where unpredictability becomes part of the process, allowing the material to shape the work as much as I do.&rdquo;
+            </blockquote>
+
+            <p class="about-text">
+              Based in Bangalore, India, and a Bachelor of Visual Art graduate (2025) from Karnataka Chitrakala Parishath College of Fineart, Nikitha Jana maintains a multidisciplinary practice spanning drawing, sculpture, sound, murals, and living biomaterials with a long-running interest in the human body and its inner systems.
+            </p>
+            <p class="about-text">
+              She approaches anatomy not as a clinical science, but as an emotional language for identity, memory, and unspoken interior states. Her recent works center on cultivated kombucha biofilm (SCOBY)&mdash;manipulated as an organic surrogate for skin through drying, dyeing, tattooing with instant henna, and structural casting.
+            </p>
+
+            <div class="monograph-columns">
+              <div>
+                <h3 class="mono-heading">Core Disciplines</h3>
+                <ul class="mono-list">
+                  <li>Cultivated Biomaterials (SCOBY)</li>
+                  <li>Small-scale &amp; Relief Sculpture</li>
+                  <li>Classical Portraiture &amp; Figure Painting</li>
+                  <li>Illustration &amp; Anatomical Drawing</li>
+                  <li>Large-scale Wall Murals &amp; Sound</li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="mono-heading">Selected Installations</h3>
+                <ul class="mono-list">
+                  <li>Bosch E3, Electronic City &mdash; 15&times;15 ft Madhubani Triptych</li>
+                  <li>Sumadhura Capitol Towers, Kadugodi &mdash; 7&times;10 ft Mural</li>
+                  <li>MRG Bliss, Singasandra &mdash; 6&times;6 ft Wall Mural</li>
+                  <li>Karnataka Shilpakala Academy &mdash; <em>Metamorphosis</em></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact & Commission Inquiry -->
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card glass-panel">
+          <div class="contact-info">
+            <p class="section-kicker">Acquisitions &amp; Commissions</p>
+            <h2 id="contact-title" class="section-title">Let&rsquo;s Work <em>Together</em></h2>
+            <p class="section-desc">
+              Available for gallery exhibitions, bespoke murals, portraiture commissions, residencies, and collaborative biomaterial installations.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-row">
+                <span class="contact-label">Email</span>
+                <div class="contact-value-wrap">
+                  <a href="mailto:nikitha654jana@gmail.com" class="contact-link">nikitha654jana@gmail.com</a>
+                  <button type="button" class="copy-btn glass-pill" id="copy-email-btn" data-copy="nikitha654jana@gmail.com">Copy</button>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Phone</span>
+                <a href="tel:+917892989730" class="contact-link">+91 7892989730</a>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Instagram</span>
+                <a href="https://instagram.com/nik_111111111111" target="_blank" rel="noopener noreferrer" class="contact-link">@nik_111111111111</a>
+              </div>
+            </div>
+
+            <div class="contact-vignette" aria-hidden="true">
+              <img src="assets/images/stag-ink.webp" alt="" loading="lazy" decoding="async">
+            </div>
+          </div>
+
+          <form class="inquiry-form" id="inquiry-form" novalidate>
+            <div class="form-field">
+              <label for="inq-name">Your Name</label>
+              <input id="inq-name" name="name" type="text" autocomplete="name" required placeholder="e.g. Ananya Rao">
+            </div>
+            <div class="form-field">
+              <label for="inq-email">Email Address</label>
+              <input id="inq-email" name="email" type="email" autocomplete="email" required placeholder="you@studio.com">
+            </div>
+            <div class="form-field">
+              <label for="inq-type">Inquiry Type</label>
+              <select id="inq-type" name="type" class="glass-select">
+                <option value="Exhibition / Curatorial">Exhibition / Curatorial</option>
+                <option value="Artwork Acquisition">Artwork Acquisition</option>
+                <option value="Wall Mural Commission">Wall Mural Commission</option>
+                <option value="Portrait / Painting Commission">Portrait / Painting Commission</option>
+                <option value="Collaboration / Press">Collaboration / Press</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="inq-message">Message</label>
+              <textarea id="inq-message" name="message" rows="4" required placeholder="Tell Nikitha about the space, piece, or project timeline..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-bronze btn-block">
+              <span>Compose Email Inquiry</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/ink-skull-emblem.webp" alt="" class="footer-emblem" aria-hidden="true" loading="lazy">
+        <span>&copy; <span id="footer-year">2026</span> Nikitha Jana &mdash; Visual Artist &middot; Bangalore, India</span>
+      </div>
+      <div class="footer-links">
+        <a href="#featured">Carousel</a>
+        <a href="#collection">Collection</a>
+        <a href="#about">Monograph</a>
+        <a href="#top">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Translucent Museum Lightbox Dialog -->
+  <dialog class="lightbox-dialog" id="artwork-lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-surface glass-panel">
+      <button type="button" class="lightbox-close glass-pill" id="lightbox-close" aria-label="Close artwork viewer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+
+      <div class="lightbox-layout">
+        <div class="lightbox-stage">
+          <img id="lightbox-img" src="assets/images/space-between-wounds.webp" alt="" class="lightbox-img">
+
+          <div class="lightbox-nav-arrows">
+            <button type="button" class="lb-arrow glass-pill" id="lb-prev" aria-label="Previous artwork">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="lb-arrow glass-pill" id="lb-next" aria-label="Next artwork">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+
+          <div class="lightbox-thumbs" id="lightbox-thumbs" hidden aria-label="Alternate views and process plates"></div>
+        </div>
+
+        <aside class="lightbox-info">
+          <div class="lb-meta-top">
+            <span class="plate-index" id="lightbox-category">BIOMATERIALS</span>
+            <span class="plate-year" id="lightbox-counter">1 / 24</span>
+          </div>
+
+          <h2 id="lightbox-title" class="lightbox-title">Artwork Title</h2>
+          <p class="lightbox-medium" id="lightbox-medium">Medium &middot; Year</p>
+
+          <dl class="lb-specs">
+            <div>
+              <dt>Dimensions</dt>
+              <dd id="lightbox-dims">&mdash;</dd>
+            </div>
+            <div>
+              <dt>Year</dt>
+              <dd id="lightbox-year">&mdash;</dd>
+            </div>
+            <div id="lb-location-row" hidden>
+              <dt>Collection / Location</dt>
+              <dd id="lightbox-location">&mdash;</dd>
+            </div>
+          </dl>
+
+          <p class="lightbox-desc" id="lightbox-desc"></p>
+
+          <div class="lightbox-actions">
+            <a href="#contact" class="btn btn-bronze btn-sm" id="lb-inquire-btn">Inquire About This Work</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

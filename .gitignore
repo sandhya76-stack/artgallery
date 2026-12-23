@@ -1,0 +1,9 @@
+# Ignore raw source PDFs (already extracted & optimized into assets/images/*.webp)
+*.pdf
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
